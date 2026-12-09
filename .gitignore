@@ -11,5 +11,6 @@ __pycache__/
 data/
 
 # MacOS
-.DS_Store.codegraph/
+.DS_Store
+.codegraph/
 err.log
